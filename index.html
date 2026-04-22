@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeonByte Cookies | Fuel Your Late Night Sessions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-grid"></div>
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+    <div class="bg-glow glow-3"></div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🍪</span>
+                <span class="logo-text">NEON<span class="accent">BYTE</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#bundles" class="nav-link">Bundles</a></li>
+                <li><a href="#about" class="nav-link">Our Story</a></li>
+                <li><a href="#rewards" class="nav-link">Rewards</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" aria-label="Shopping cart">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <a href="#order" class="btn btn-glow">Order Now</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <header id="hero" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-icon">⚡</span>
+                <span>FREE DELIVERY AFTER 10PM</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">COOKIES FOR</span>
+                <span class="title-line glitch" data-text="NIGHT OWLS">NIGHT OWLS</span>
+            </h1>
+            <p class="hero-subtitle">
+                Freshly baked. Delivered hot. Perfect for your 2AM gaming sessions, 
+                coding marathons, and everything in between.
+            </p>
+            <div class="hero-ctas">
+                <a href="#menu" class="btn btn-glow btn-large">
+                    <span>Browse Menu</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#bundles" class="btn btn-outline btn-large">
+                    <span>View Bundles</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-value">10PM</span>
+                    <span class="stat-label">to 4AM</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-value">15</span>
+                    <span class="stat-label">Min Delivery</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-value">4.9</span>
+                    <span class="stat-label">⭐ Rating</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="cookie-display">
+                <div class="cookie-glow"></div>
+                <div class="cookie-main">🍪</div>
+                <div class="cookie-particles">
+                    <span></span><span></span><span></span>
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Featured Products -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// THE MENU</span>
+                <h2 class="section-title">SELECT YOUR <span class="accent">POWER-UP</span></h2>
+                <p class="section-subtitle">Each cookie hand-crafted and baked fresh when you order</p>
+            </div>
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="classic">Classic</button>
+                <button class="filter-btn" data-filter="loaded">Loaded</button>
+                <button class="filter-btn" data-filter="limited">Limited</button>
+                <button class="filter-btn" data-filter="vegan">Vegan</button>
+            </div>
+            <div class="menu-grid">
+                <!-- Cookie Card 1 -->
+                <article class="cookie-card" data-category="classic">
+                    <div class="card-glow"></div>
+                    <div class="card-image">
+                        <div class="cookie-emoji">🍪</div>
+                        <span class="card-badge bestseller">BESTSELLER</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Midnight Chip</h3>
+                        <p class="card-desc">Double chocolate chips, brown butter, sea salt flakes. The OG.</p>
+                        <div class="card-meta">
+                            <div class="card-stats">
+                                <span class="stat-item">🔥 420 cal</span>
+                                <span class="stat-item">⏱️ 12 min</span>
+                            </div>
+                            <span class="card-price">$4.50</span>
+                        </div>
+                        <button class="add-to-cart-btn">
+                            <span>Add to Cart</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 5v14M5 12h14"/>
+                            </svg>
+                        </button>
+                    </div>
+                </article>
+                <!-- Cookie Card 2 -->
+                <article class="cookie-card" data-category="loaded">
+                    <div class="card-glow"></div>
+                    <div class="card-image">
+                        <div class="cookie-emoji">🥜</div>
+                        <span class="card-badge new">NEW</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Peanut Butter Overload</h3>
+                        <p class="card-desc">Peanut butter stuffed, Reese's pieces, drizzled with more PB.</p>
+                        <div class="card-meta">
+                            <div class="card-stats">
+                                <span class="stat-item">🔥 520 cal</span>
+                                <span class="stat-item">⏱️ 15 min</span>
+                            </div>
+                            <span class="card-price">$5.50</span>
+                        </div>
+                        <button class="add-to-cart-btn">
+                            <span>Add to Cart</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 5v14M5 12h14"/>
+                            </svg>
+                        </button>
+                    </div>
+                </article>
+                <!-- Cookie Card 3 -->
+                <article class="cookie-card" data-category="limited">
+                    <div class="card-glow"></div>
+                    <div class="card-image">
+                        <div class="cookie-emoji">🎮</div>
+                        <span class="card-badge limited">LIMITED</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Player One</h3>
+                        <p class="card-desc">Blue raspberry, white chocolate, pop rocks. Level up your snack game.</p>
+                        <div class="card-meta">
+                            <div class="card-stats">
+                                <span class="stat-item">🔥 380 cal</span>
+                                <span class="stat-item">⏱️ 12 min</span>
+                            </div>
+                            <span class="card-price">$6.00</span>
+                        </div>
+                        <button class="add-to-cart-btn">
+                            <span>Add to Cart</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 5v14M5 12h14"/>
+                            </svg>
+                        </button>
+                    </div>
+                </article>
+                <!-- Cookie Card 4 -->
+                <article class="cookie-card" data-category="classic">
+                    <div class="card-glow"></div>
+                    <div class="card-image">
+                        <div class="cookie-emoji">🍫</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Triple Threat</h3>
+                        <p class="card-desc">Dark, milk, and white chocolate in one legendary cookie.</p>
+                        <div class="card-meta">
+                            <div class="card-stats">
+                                <span class="stat-item">🔥 450 cal</span>
+                                <span class="stat-item">⏱️ 12 min</span>
+                            </div>
+                            <span class="card-price">$5.00</span>
+                        </div>
+                        <button class="add-to-cart-btn">
+                            <span>Add to Cart</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 5v14M5 12h14"/>
+                            </svg>
+                        </button>
+                    </div>
+                </article>
+                <!-- Cookie Card 5 -->
+                <article class="cookie-card" data-category="loaded">
+                    <div class="card-glow"></div>
+                    <div class="card-image">
+                        <div class="cookie-emoji">🧁</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Birthday Bash</h3>
+                        <p class="card-desc">Funfetti, cream cheese frosting center, rainbow sprinkles.</p>
+                        <div class="card-meta">
+                            <div class="card-stats">
+                                <span class="stat-item">🔥 480 cal</span>
+                                <span class="stat-item">⏱️ 15 min</span>
+                            </div>
+                            <span class="card-price">$5.50</span>
+                        </div>
+                        <button class="add-to-cart-btn">
+                            <span>Add to Cart</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 5v14M5 12h14"/>
+                            </svg>
+                        </button>
+                    </div>
+                </article>
+                <!-- Cookie Card 6 -->
+                <article class="cookie-card" data-category="vegan">
+                    <div class="card-glow"></div>
+                    <div class="card-image">
+                        <div class="cookie-emoji">🌱</div>
+                        <span class="card-badge vegan">VEGAN</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Green Mode</h3>
+                        <p class="card-desc">Oat-based, dark chocolate, coconut oil. 100% plant-powered.</p>
+                        <div class="card-meta">
+                            <div class="card-stats">
+                                <span class="stat-item">🔥 350 cal</span>
+                                <span class="stat-item">⏱️ 12 min</span>
+                            </div>
+                            <span class="card-price">$5.00</span>
+                        </div>
+                        <button class="add-to-cart-btn">
+                            <span>Add to Cart</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 5v14M5 12h14"/>
+                            </svg>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!-- Bundles Section -->
+    <section id="bundles" class="bundles-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// SAVE MORE</span>
+                <h2 class="section-title">PARTY <span class="accent">PACKS</span></h2>
+                <p class="section-subtitle">Stock up for the squad. Better value, more cookies.</p>
+            </div>
+            <div class="bundles-grid">
+                <div class="bundle-card">
+                    <div class="bundle-header">
+                        <span class="bundle-icon">🎯</span>
+                        <h3 class="bundle-name">Solo Queue</h3>
+                        <p class="bundle-desc">Perfect for a solo session</p>
+                    </div>
+                    <div class="bundle-content">
+                        <ul class="bundle-includes">
+                            <li>4 Cookies of your choice</li>
+                            <li>1 Milk or Cold Brew</li>
+                            <li>Free delivery</li>
+                        </ul>
+                        <div class="bundle-pricing">
+                            <span class="bundle-original">$22</span>
+                            <span class="bundle-price">$18</span>
+                        </div>
+                        <button class="btn btn-glow btn-full">Select Bundle</button>
+                    </div>
+                </div>
+                <div class="bundle-card featured">
+                    <div class="bundle-badge">MOST POPULAR</div>
+                    <div class="bundle-header">
+                        <span class="bundle-icon">🎮</span>
+                        <h3 class="bundle-name">Squad Pack</h3>
+                        <p class="bundle-desc">Fuel the whole crew</p>
+                    </div>
+                    <div class="bundle-content">
+                        <ul class="bundle-includes">
+                            <li>12 Cookies (mix & match)</li>
+                            <li>4 Drinks of choice</li>
+                            <li>Priority delivery</li>
+                            <li>Free cookie upgrade</li>
+                        </ul>
+                        <div class="bundle-pricing">
+                            <span class="bundle-original">$65</span>
+                            <span class="bundle-price">$49</span>
+                        </div>
+                        <button class="btn btn-glow btn-full">Select Bundle</button>
+                    </div>
+                </div>
+                <div class="bundle-card">
+                    <div class="bundle-header">
+                        <span class="bundle-icon">🏆</span>
+                        <h3 class="bundle-name">LAN Party</h3>
+                        <p class="bundle-desc">Go big or go home</p>
+                    </div>
+                    <div class="bundle-content">
+                        <ul class="bundle-includes">
+                            <li>24 Cookies (mix & match)</li>
+                            <li>8 Drinks</li>
+                            <li>2 Limited edition flavors</li>
+                            <li>VIP priority delivery</li>
+                        </ul>
+                        <div class="bundle-pricing">
+                            <span class="bundle-original">$120</span>
+                            <span class="bundle-price">$89</span>
+                        </div>
+                        <button class="btn btn-glow btn-full">Select Bundle</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About / Features -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-tag">// OUR STORY</span>
+                    <h2 class="section-title">BUILT FOR <span class="accent">NIGHT SHIFT</span></h2>
+                    <p class="about-text">
+                        Started by two developers tired of stale vending machine snacks during 
+                        late-night coding sessions. We thought: what if you could get warm, 
+                        fresh-baked cookies delivered right to your desk at 2AM?
+                    </p>
+                    <p class="about-text">
+                        Now we're fueling thousands of gamers, coders, students, and night owls 
+                        across the city. Every cookie baked fresh, delivered fast, optimized 
+                        for maximum satisfaction.
+                    </p>
+                    <div class="features-grid">
+                        <div class="feature">
+                            <span class="feature-icon">🔥</span>
+                            <div>
+                                <h4>Baked Fresh</h4>
+                                <p>Made when you order, not before</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">⚡</span>
+                            <div>
+                                <h4>15 Min Delivery</h4>
+                                <p>Still warm when it arrives</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🌙</span>
+                            <div>
+                                <h4>Open Late</h4>
+                                <p>10PM to 4AM, every night</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🎮</span>
+                            <div>
+                                <h4>Gamer Tested</h4>
+                                <p>No greasy controllers, promise</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="neon-box">
+                        <div class="neon-text">OPEN</div>
+                        <div class="neon-subtext">10PM - 4AM</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Rewards Section -->
+    <section id="rewards" class="rewards-section">
+        <div class="container">
+            <div class="rewards-card">
+                <div class="rewards-content">
+                    <span class="section-tag">// LOYALTY PROGRAM</span>
+                    <h2 class="section-title">JOIN THE <span class="accent">BYTE CLUB</span></h2>
+                    <p>Earn XP with every order. Level up for exclusive rewards, 
+                       early access to limited flavors, and free cookies.</p>
+                    <ul class="rewards-perks">
+                        <li><span>🎁</span> Free cookie on signup</li>
+                        <li><span>⭐</span> 1 XP per $1 spent</li>
+                        <li><span>🎮</span> Exclusive member flavors</li>
+                        <li><span>🚀</span> Birthday month double XP</li>
+                    </ul>
+                    <form class="rewards-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-glow">Join Free</button>
+                    </form>
+                </div>
+                <div class="rewards-visual">
+                    <div class="xp-display">
+                        <div class="xp-ring">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="45" class="xp-bg"/>
+                                <circle cx="50" cy="50" r="45" class="xp-fill"/>
+                            </svg>
+                            <div class="xp-text">
+                                <span class="xp-level">LVL</span>
+                                <span class="xp-number">12</span>
+                            </div>
+                        </div>
+                        <div class="xp-label">2,450 / 3,000 XP</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// REVIEWS</span>
+                <h2 class="section-title">WHAT <span class="accent">PLAYERS</span> SAY</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">🎮</div>
+                        <div>
+                            <span class="testimonial-name">Alex_Dev</span>
+                            <span class="testimonial-title">Software Engineer</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Ordered at 2AM during a production bug. Cookies arrived before 
+                        I fixed the bug. 10/10 would deploy again."
+                    </p>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">🎯</div>
+                        <div>
+                            <span class="testimonial-name">NightOwl_Sarah</span>
+                            <span class="testimonial-title">Streamer</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "My chat goes wild every time the NeonByte delivery shows up 
+                        on stream. The Player One cookie is INSANE."
+                    </p>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">📚</div>
+                        <div>
+                            <span class="testimonial-name">StudyMode_Mike</span>
+                            <span class="testimonial-title">Med Student</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Finals week survival kit: coffee, flashcards, and NeonByte 
+                        cookies. The Squad Pack got me through biochem."
+                    </p>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Order CTA -->
+    <section id="order" class="order-section">
+        <div class="container">
+            <div class="order-cta">
+                <h2>Ready to <span class="accent">Level Up</span> Your Snack Game?</h2>
+                <p>Fresh cookies, delivered fast, available now.</p>
+                <div class="order-actions">
+                    <a href="#menu" class="btn btn-glow btn-large">Order Now</a>
+                    <a href="#" class="btn btn-outline btn-large">Download App</a>
+                </div>
+                <div class="app-badges">
+                    <span>📱 Available on iOS & Android</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🍪</span>
+                        <span class="logo-text">NEON<span class="accent">BYTE</span></span>
+                    </a>
+                    <p>Cookies for night owls. Baked fresh, delivered fast.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="Instagram">📸</a>
+                        <a href="#" aria-label="TikTok">🎵</a>
+                        <a href="#" aria-label="Discord">💬</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#">All Cookies</a></li>
+                        <li><a href="#">Bundles</a></li>
+                        <li><a href="#">Drinks</a></li>
+                        <li><a href="#">Limited Drops</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Delivery Info</a></li>
+                        <li><a href="#">Allergens</a></li>
+                        <li><a href="#">Feedback</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NeonByte Cookies. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Cookies (the legal kind)</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
